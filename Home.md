@@ -1,4 +1,4 @@
-Version History
+### Version History
 
 1.0.0
 * Official Release
